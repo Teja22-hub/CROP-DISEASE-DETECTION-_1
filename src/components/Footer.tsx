@@ -26,7 +26,7 @@ export function Footer() {
             <PhoneCall className="w-4 h-4 text-agri-400 animate-pulse" />
             <div>
               <span className="block text-[10px] text-slate-400">Emergency Crop Helpline</span>
-              <span>1800-180-1551 (Kisan Call Center)</span>
+              <span>9907499074 (Teja Call Center)</span>
             </div>
           </div>
         </div>
