@@ -258,7 +258,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
           const newComment = {
             id: `c-${Date.now()}`,
             author: user.name,
-            authorRole: user.role === 'EXPERT' ? 'Agriculture Expert' : user.role === 'ADMIN' ? 'Admin' : 'Farmer',
+            authorRole: (user.role === 'EXPERT' ? 'Agriculture Expert' : user.role === 'ADMIN' ? 'Admin' : 'Farmer') as 'Farmer' | 'Agriculture Expert' | 'Admin',
             text: commentText,
             date: 'Just now',
             isVerifiedExpert: user.role === 'EXPERT'
